@@ -1,0 +1,16 @@
+# Default configuration template
+# Update these values to fit the experiment or deployment context.
+
+project:
+  name: "TrustDeep"
+  version: "0.1.0"
+  description: "Research repository infrastructure"
+
+paths:
+  root: "."
+  data_dir: "data"
+  outputs_dir: "outputs"
+
+logging:
+  level: "INFO"
+  file_name: "default.log"

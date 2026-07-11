@@ -1,0 +1,11 @@
+# Dataset configuration template
+# Describe dataset locations and processing preferences here.
+
+dataset:
+  name: "faceforensics"
+  train_split: "train"
+  val_split: "val"
+  test_split: "test"
+  root_dir: "data"
+  image_size: 224
+  normalize: true

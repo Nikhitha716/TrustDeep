@@ -1,0 +1,9 @@
+# Model configuration template
+# Keep this generic and reusable for future model integrations.
+
+model:
+  name: "placeholder_model"
+  input_channels: 3
+  embedding_dim: 512
+  dropout: 0.1
+  pretrained: false

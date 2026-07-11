@@ -1,0 +1,9 @@
+# Logging configuration template
+# Configure logging destinations and verbosity here.
+
+logging:
+  level: "INFO"
+  sink: "outputs/logs/trustdeep.log"
+  rotation: "10 MB"
+  retention: "7 days"
+  enqueue: true

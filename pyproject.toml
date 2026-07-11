@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustdeep"
+version = "0.1.0"
+description = "Trustworthy multi-task deepfake forensics research infrastructure"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "TrustDeep Contributors" }]
+license = { text = "MIT" }
+dependencies = []
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
